@@ -12,7 +12,7 @@
 A vanilla-preserving modpack focused on interaction, interface clarity, and visual harmony. No new gameplay systems are introduced. No progression changes are made. Vanilla mechanics remain intact.
 
 ### Performance baseline
-Untapped Harmony is built on top of the _Simply Optimized_ modpack, inheriting its carefully curated performance and stability improvements.
+Untapped Harmony is built on top of the _Performium_ modpack, inheriting its curated performance and stability improvements.
 
 ### Preserving Vanilla Identity
 This pack intentionally preserves vanilla friction where it is fundamental to Minecraft’s gameplay identity, focusing on refinement, clarity, and feedback rather than mechanical shortcuts or automation.
@@ -29,7 +29,7 @@ Physics behavior is also context-aware: skeletons visually disassemble into indi
 For a comprehensive and commented list of config changes refer to the [Config Changes](https://github.com/Liberato116/Vanilla-Harmonize/wiki/Config-Changes) page on the [wiki](https://github.com/Liberato116/Vanilla-Harmonize/wiki).
 
 
-Full credit to the [Simply Optimized](https://modrinth.com/modpack/sop) project and its contributors for Harmony's performance. This pack expands upon its foundation with a strong focus on interface, interaction, and visual harmony.
+Full credit to the [Performium](https://modrinth.com/modpack/performium-was-taken) project and its contributors for Harmony's performance. This pack expands upon its foundation with a strong focus on interface, interaction, and visual harmony.
 
 <details>
 <summary>Main mod list:</summary>
